@@ -1,4 +1,9 @@
 # SHA-256 on FPGA
+[![Verification](https://github.com/xum54/sha256-vhdl/actions/workflows/checks.yml/badge.svg)](https://github.com/xum54/sha256-vhdl/actions/workflows/checks.yml)
+![VHDL](https://img.shields.io/badge/VHDL-2008-blue)
+![FPGA](https://img.shields.io/badge/FPGA-Cyclone%20IV-purple)
+![Hardware Verification](https://img.shields.io/badge/Hardware%20Verification-100%2F100-brightgreen)
+[![License](https://img.shields.io/badge/License-MIT-yellow)](LICENSE)
 
 A VHDL-2008 SHA-256 engine with a UART interface for single and repeated hashing. The FPGA handles padding, block chaining and every hash iteration. An ESP32 bridges a USB serial console to the FPGA. A Python verifier compares the returned digests with `hashlib`.
 
