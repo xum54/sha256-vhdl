@@ -1,0 +1,34 @@
+# Simulation and synthesis
+build/
+work/
+*.cf
+*.o
+*.ghw
+*.vcd
+*.fst
+/sha256_core_tb
+/sha256_stream_tb
+/sha256_uart_tb
+# Quartus
+db/
+incremental_db/
+output_files/
+*.qws
+*.sof
+*.pof
+*.jic
+*.rpt
+*.summary
+*.bak
+*.qpf
+*.qsf
+# Firmware, host and local reports
+.pio/
+.venv/
+__pycache__/
+*.pyc
+results*.csv
+.env
+.vscode/
+.idea/
+.DS_Store
