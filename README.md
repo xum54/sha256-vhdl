@@ -101,3 +101,7 @@ The [verifier](verification/verify.py) sends 100 distinct messages with 100 dist
 
 - [NIST FIPS 180-4, Secure Hash Standard](https://doi.org/10.6028/NIST.FIPS.180-4) — SHA-256 operations, constants, padding and compression.
 - [Python hashlib](https://docs.python.org/3/library/hashlib.html) — independent digest calculation.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
